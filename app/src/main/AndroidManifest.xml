@@ -15,7 +15,7 @@
             android:name=".mostra_de_bl"
             android:exported="false" />
         <activity
-            android:name=".modelo_de_boys_love"
+            android:name=".BoysloveAdaptador"
             android:exported="false" />
         <activity
             android:name=".lista_de_bl"

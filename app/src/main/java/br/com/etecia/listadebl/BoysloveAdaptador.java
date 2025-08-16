@@ -7,8 +7,11 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.recyclerview.widget.RecyclerView;
 
-public class modelo_de_boys_love extends AppCompatActivity {
+public class BoysloveAdaptador extends AppCompatActivity {
+
+    RecyclerView
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
